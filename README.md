@@ -19,4 +19,4 @@ This project demonstrates the use of cross-validation techniques in Python for e
 ## How to Run
 1. Clone the repository
 2. Ensure Python and required libraries are installed
-3. Run `cross_validation_demo.py`
+3. Run `cross_val Practice code.ipynb`
